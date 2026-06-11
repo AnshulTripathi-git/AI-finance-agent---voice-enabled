@@ -177,7 +177,7 @@ docker-compose up --build
 
 ## 📝 Authors
 
-* Abhay Sharma
+* Anshul Tripathi
 
 ---
 
